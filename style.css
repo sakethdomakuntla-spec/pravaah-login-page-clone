@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #2c1a55, #3e5d75, #022c43, #5b2a86);
+    background-size: 400% 400%;
+    animation: MovingGradient 15s ease 0s infinite;
+}
+@keyframes MovingGradient {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 726px;
+    width:490px;
+    border: 1.6px solid cyan;
+    box-shadow: 0 0 40px 0px rgba(0, 255, 255, 0.7);
+    border-radius: 23px;
+    background-color:rgba(0,0,0,0.8);
+}
+.box{
+    box-sizing: border-box;
+    height: 100%;
+    width: 100%;
+    padding: 56px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+img{
+    height: auto;
+    width: 200px;
+    filter: drop-shadow(0px 0px 10px aqua);
+}
+.text{
+    font-family: "Orbitron", sans-serif;
+    color: cyan;
+    text-shadow: 0px 0px 10px cyan;
+    font-size: x-large;
+    font-weight :900;
+}
+.intext{
+    text-align: center;
+    padding: 10px 70px;
+    border-radius: 10px;
+    background-color:rgb(70, 68, 68);
+    color: white;
+    border: none;
+}
+.intext:active{
+    background-color: rgba(255,255,255,0.1);
+}
+.intext:focus{
+    outline: none;
+    box-shadow: 0px 0px 12px cyan;
+    transition: box-shadow ease-in-out 400ms;
+}
+.intext::placeholder{
+    color:grey;
+}
+
+#Email{
+    margin-top: 12px;
+}
+.but{
+    padding:10px 67px;
+    width: 340px;
+    border-radius: 6px;
+    font-weight: 600;
+    border: none;
+}
+.but:hover{
+    box-shadow: 0px 0px 25px cyan;
+    transition: box-shadow  ease 500ms;
+    cursor: pointer;
+}
+#login{
+    background-color: cyan;
+}
+.or{
+    font-family: "Orbitron", sans-serif;
+    color: rgb(219, 203, 203);
+}
+#google{
+    display: flex;
+    margin-top: 10px;
+    background-color: white;
+    column-gap: 5px;
+}
+#google>svg{
+    height: 12px;
+}
+.last{
+    font-family: "Orbitron", sans-serif;
+    color: rgba(255,255,255,0.8);
+    font-size:small;
+    font-weight: 100;
+}
+.last>span{
+    color: aqua;
+}
+.last>span:hover{
+    text-shadow: 0px 0px 9px cyan;
+    cursor: pointer;
+}
